@@ -1,1 +1,52 @@
-Welcome to the ankiconnect wiki!
+# Ankiconnect
+
+| Completed | Action | Type |
+| ---       | ---    | --- |
+| | version | misc |
+| | upgrade | misc |
+| | multi | misc |
+| | deckNames | decks |
+| | deckNamesAndIds | decks |
+| | getDecks | decks |
+| | changeDeck | decks |
+| | deleteDecks | decks |
+| | getDeckConfig | decks |
+| | saveDeckConfig | decks |
+| | setDeckConfigId | decks |
+| | cloneDeckConfigId | decks |
+| | removeDeckConfigId | decks |
+| | modelNames | models |
+| | modelNamesAndIds | models |
+| | modelFieldNames | models | 
+| | modelFieldsOnTemplates | models |
+| | addNote | notes |
+| | addNotes | notes |
+| | canAddNotes | notes |
+| | updateNoteFields | notes |
+| | addTags | notes |
+| | removeTags | notes |
+| | getTags | notes |
+| | findNotes | notes |
+| | notesInfo | notes |
+| | suspend | cards |
+| | unsuspend | cards |
+| | areSuspended | cards |
+| | areDue | cards |
+| | getIntervals | cards |
+| | findCards | cards |
+| | cardsToNotes | cards |
+| | cardsInfo | cards |
+| | storeMediaFile | cards |
+| | retrieveMediaFile | cards |
+| | deleteMediaFile | cards |
+| | guiBrowse | graphical |
+| | guiAddCards | graphical |
+| | guiCurrentCard | graphical |
+| | guiStartCardTimer | graphical |
+| | guiShowQuestion | graphical |
+| | guiShowAnswer | graphical |
+| | guiAnswerCard | graphical |
+| | guiDeckOverview | graphical |
+| | guiDeckBrowser | graphical |
+| | guiDeckReview | graphical |
+| | guiExitAnki | graphical |
